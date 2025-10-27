@@ -1,0 +1,6 @@
+[submodule "Alicia_duo_sdk"]
+	path = Alicia_duo_sdk
+	url = git@github.com:conley2bin/Alicia_duo_sdk.git
+[submodule "xuanya"]
+	path = xuanya
+	url = git@github.com:conley2bin/xuanya.git

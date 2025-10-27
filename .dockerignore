@@ -1,0 +1,150 @@
+# Git files
+.git
+.gitignore
+**/.git
+**/.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info
+dist
+build
+eggs
+.eggs
+parts
+bin
+var
+sdist
+develop-eggs
+.installed.cfg
+lib
+lib64
+pip-log.txt
+
+# Virtual environments
+venv
+env
+ENV
+.venv
+.env
+
+# IDE files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Documentation build files
+docs/_build
+docs/.doctrees
+
+# Test coverage
+.coverage
+.coverage.*
+htmlcov
+.pytest_cache
+.tox
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+tmp/
+temp/
+
+# ROS specific
+devel/
+install/
+log/
+build/
+*.bag
+*.db3
+
+# Docker files (avoid recursive copying)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Build scripts (will be copied separately)
+build.sh
+run.sh
+
+# Conda environment export (not needed in container)
+xuanya.yaml
+environment.yml
+*.yaml.bak
+
+# System files
+Thumbs.db
+desktop.ini
+
+# Workspace analysis output
+xuanya/workspace_analysis/workspace_config_show/
+xuanya/workspace_analysis/workspace_show/
+xuanya/workspace_analysis/*.png
+xuanya/workspace_analysis/*.jpg
+xuanya/workspace_analysis/*.pdf
+xuanya/workspace_analysis/*.txt
+
+# MacOS specific
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux specific
+.directory
+.Trash-*
+
+# Windows specific
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup files
+*.backup
+*.bk
+*.orig
+
+# Archive files
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+
+# Large data files
+*.csv
+*.dat
+*.db
+*.sqlite
+
+# Model files (if any)
+*.h5
+*.pkl
+*.pth
+*.onnx
+*.pb
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Image datasets (keep config images)
+datasets/
+data/
+images/
+!xuanya/config/
