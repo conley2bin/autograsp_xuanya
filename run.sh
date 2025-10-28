@@ -16,8 +16,9 @@ fi
 # Run container
 docker run \
     --rm -it \
-    --name xuanya \
-    --network host \
-    --privileged \
+    --name autograsp_xuanya \
     $DEVICE_ARG \
-    xuanya
+    --ipc host \
+    --network host \
+    autograsp_xuanya \
+    # --privileged \

@@ -9,9 +9,10 @@ if [ "$1" == "--proxy" ]; then
         --build-arg HTTP_PROXY=http://127.0.0.1:8118 \
         --build-arg HTTPS_PROXY=http://127.0.0.1:8118 \
         --network host \
-        -t xuanya
+        --build-arg CACHEBUST=$(date +%s) \
+        -t autograsp_xuanya
 else
-    docker build . -t xuanya
+    docker build . -t autograsp_xuanya
 fi
 
 echo "Build complete. Run with: ./run.sh [serial_port]"

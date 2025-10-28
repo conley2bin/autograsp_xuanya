@@ -21,13 +21,14 @@ WORKDIR /workspace
 # Copy projects
 COPY Alicia_duo_sdk /workspace/Alicia_duo_sdk
 COPY xuanya /workspace/xuanya
+ARG CACHEBUST=1
 COPY entrypoint.sh /workspace/entrypoint.sh
 
 # Install SDK
 RUN pip3 install -e /workspace/Alicia_duo_sdk --no-deps
 
 # Set Python path
-ENV PYTHONPATH="/workspace/Alicia_duo_sdk:${PYTHONPATH}"
+ENV PYTHONPATH="/workspace/Alicia_duo_sdk"
 
 # Make scripts executable
 RUN chmod +x /workspace/entrypoint.sh
