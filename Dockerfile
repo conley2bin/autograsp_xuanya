@@ -20,8 +20,8 @@ WORKDIR /workspace
 
 # Copy projects
 COPY Alicia_duo_sdk /workspace/Alicia_duo_sdk
-COPY xuanya /workspace/xuanya
 ARG CACHEBUST=1
+COPY xuanya /workspace/xuanya
 COPY entrypoint.sh /workspace/entrypoint.sh
 
 # Install SDK
