@@ -17,8 +17,8 @@ fi
 docker run \
     --rm -it \
     --name autograsp_xuanya \
-    $DEVICE_ARG \
-    --ipc host \
     --network host \
+    --ipc host \
+    $DEVICE_ARG \
     autograsp_xuanya \
     # --privileged \
